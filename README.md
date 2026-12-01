@@ -324,9 +324,6 @@ Seven-Segment-Display-CSE231/
 |:-:|
 | **Md Mahdi Hasan** |
 | Tonmoy Biswas |
-| Fiad Sarowar |
-| Shilvia Islam Lio |
-| Puja Ghosh |
 
  **Faculty:** Dr. Md. Abdur Razzak  ·   **Submitted to:** Jannatul Ferdaous  ·   **Submitted:** 24 Nov 2023
 
