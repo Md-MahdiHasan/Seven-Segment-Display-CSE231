@@ -148,7 +148,7 @@ def divider():
     return "\n".join(o)
 
 os.makedirs(out, exist_ok=True)
-for name, fn in [("header.svg", header), ("sequence.svg", strip)]:
+for name, fn in [("header-v2.svg", header), ("sequence-v2.svg", strip)]:
     with open(os.path.join(out, name), "w") as f:
         f.write(fn())
 print("ok")
@@ -169,5 +169,5 @@ def segmap():
     o.append('<text x="85" y="216" text-anchor="middle" style="font:700 13px Consolas,monospace;fill:#90a4ae">a b c d e f g</text>')
     o.append('</svg>')
     return "\n".join(o)
-with open(os.path.join(out, "segment-map.svg"), "w") as f:
+with open(os.path.join(out, "segment-map-v2.svg"), "w") as f:
     f.write(segmap())

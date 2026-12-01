@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner/header.svg?v=2" alt="Seven Segment Display animated banner" width="100%"/>
+<img src="assets/banner/header-v2.svg" alt="Seven Segment Display animated banner" width="100%"/>
 
 <a href="#objective"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=700&color=FF3B30&center=true&vCenter=true&width=760&height=50&lines=Displaying+%22032DL-21D31DS1%22+on+a+7-segment;Combinational+design+with+74151+multiplexers;Sequential+MOD-14+counter+with+JK+flip-flops;Clocked+by+an+NE555+astable+timer;Simulated+in+Logisim+%2B+built+on+breadboards" alt="Typing SVG"/></a>
 
@@ -73,7 +73,7 @@ The finished hardware cycling through **`032DL-21D31DS1`** on a common-cathode s
 The project shows our skills in digital logic design. We first built the display logic as a **combinational circuit** (and picked the **multiplexer** design as the most efficient one), then made it run on its own as a **sequential circuit** using **JK flip-flops** clocked by an **IC 555 timer**. Each design was simulated in **Logisim** and the final version was built on real breadboards.
 
 <div align="center">
-<img src="assets/banner/sequence.svg?v=2" alt="The 14-character sequence 032DL-21D31DS1 in seven-segment form" width="100%"/>
+<img src="assets/banner/sequence-v2.svg" alt="The 14-character sequence 032DL-21D31DS1 in seven-segment form" width="100%"/>
 </div>
 
 ---
@@ -107,7 +107,7 @@ flowchart LR
 > `1` = segment ON · `0` = segment OFF · `X` = don't care
 
 <div align="center">
-<img src="assets/banner/segment-map.svg?v=2" alt="Segment labels a to g" width="170"/>
+<img src="assets/banner/segment-map-v2.svg" alt="Segment labels a to g" width="170"/>
 </div>
 
 | # | Char | A | B | C | D | a | b | c | d | e | f | g |
