@@ -1,31 +1,53 @@
 <div align="center">
 
-# 🔢 Seven Segment Display — `032DL-21D31DS1`
+<img src="assets/banner/header.svg" alt="Seven Segment Display animated banner" width="100%"/>
 
-### CSE231L · Digital Logic Design Project · North South University
+<a href="#-objective"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=700&color=00E5FF&center=true&vCenter=true&width=760&height=50&lines=%F0%9F%94%A2+Displaying+%22032DL-21D31DS1%22+on+a+7-segment;%F0%9F%94%80+Combinational+design+with+74151+multiplexers;%E2%8F%B1%EF%B8%8F+Sequential+MOD-14+counter+with+JK+flip-flops;%F0%9F%94%8C+Clocked+by+an+NE555+astable+timer;%F0%9F%A7%AA+Simulated+in+Logisim+%2B+built+on+breadboards" alt="Typing SVG"/></a>
 
 <p>
-  <img src="https://img.shields.io/badge/Logisim-2.7.1-2ea44f?style=for-the-badge&logo=circuitverse&logoColor=white" alt="Logisim 2.7.1"/>
-  <img src="https://img.shields.io/badge/Digital%20Logic-Design-ff6f00?style=for-the-badge" alt="Digital Logic Design"/>
-  <img src="https://img.shields.io/badge/Hardware-Breadboard-e91e63?style=for-the-badge" alt="Breadboard"/>
-  <img src="https://img.shields.io/badge/Timer-NE555-8e44ad?style=for-the-badge" alt="NE555"/>
+  <img src="https://img.shields.io/badge/Logisim-2.7.1-00C853?style=for-the-badge&logo=circuitverse&logoColor=white" alt="Logisim 2.7.1"/>
+  <img src="https://img.shields.io/badge/Digital%20Logic-Design-FF6D00?style=for-the-badge&logo=probot&logoColor=white" alt="Digital Logic Design"/>
+  <img src="https://img.shields.io/badge/Hardware-Breadboard-F50057?style=for-the-badge&logo=arduino&logoColor=white" alt="Breadboard"/>
+  <img src="https://img.shields.io/badge/Clock-NE555-AA00FF?style=for-the-badge&logo=clockify&logoColor=white" alt="NE555"/>
 </p>
 <p>
-  <img src="https://img.shields.io/badge/IC-74151%20MUX-1e88e5?style=flat-square" alt="74151"/>
-  <img src="https://img.shields.io/badge/IC-74107%20JK%20Flip--Flop-00acc1?style=flat-square" alt="74107"/>
-  <img src="https://img.shields.io/badge/IC-7411%20AND-43a047?style=flat-square" alt="7411"/>
-  <img src="https://img.shields.io/badge/Counter-MOD--14-fdd835?style=flat-square" alt="MOD-14"/>
-  <img src="https://img.shields.io/badge/Course-CSE231L-c62828?style=flat-square" alt="CSE231L"/>
-  <img src="https://img.shields.io/badge/License-Apache%202.0-blue?style=flat-square" alt="License"/>
+  <img src="https://img.shields.io/badge/74151-8%3A1%20MUX%20%C3%977-2979FF?style=flat-square&labelColor=0b0f1a" alt="74151"/>
+  <img src="https://img.shields.io/badge/74107-JK%20Flip--Flop%20%C3%972-00B8D4?style=flat-square&labelColor=0b0f1a" alt="74107"/>
+  <img src="https://img.shields.io/badge/7411-3--input%20AND-00E676?style=flat-square&labelColor=0b0f1a" alt="7411"/>
+  <img src="https://img.shields.io/badge/Counter-MOD--14-FFD600?style=flat-square&labelColor=0b0f1a" alt="MOD-14"/>
+  <img src="https://img.shields.io/badge/Course-CSE231L-FF1744?style=flat-square&labelColor=0b0f1a" alt="CSE231L"/>
+  <img src="https://img.shields.io/badge/License-Apache%202.0-651FFF?style=flat-square&labelColor=0b0f1a" alt="License"/>
+  <img src="https://img.shields.io/github/repo-size/Md-MahdiHasan/Seven-Segment-Display-CSE231?style=flat-square&color=FF4081&labelColor=0b0f1a" alt="Repo size"/>
 </p>
 
-<img src="assets/images/demo.gif" alt="Hardware demo" width="260"/>
+<table>
+<tr>
+<td align="center" width="300">
+<img src="assets/images/demo.gif" alt="Hardware demo" width="250"/>
+</td>
+<td>
 
-*The finished breadboard circuit cycling through `032DL-21D31DS1` on a common-cathode seven-segment display.*
+### 🎬 Live on the breadboard
+
+The finished hardware cycling through **`032DL-21D31DS1`** on a common-cathode seven-segment display.
+
+| | |
+|:--|:--|
+| 🔤 **Characters** | 14 |
+| 🧠 **Core logic** | 7 × 8:1 MUX |
+| 🔁 **Counter** | MOD-14 JK |
+| ⏱️ **Clock** | NE555 astable |
+| 💰 **Cost** | ≈ Tk. 1,266 |
+
+▶️ [**Watch the full video**](assets/video/hardware-demo.mp4)
+
+</td>
+</tr>
+</table>
 
 </div>
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## 📑 Table of Contents
 
@@ -43,7 +65,7 @@
 - [👥 Team](#-team)
 - [📜 License](#-license)
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## 🎯 Objective
 
@@ -52,14 +74,10 @@
 The project shows our skills in digital logic design. We first built the display logic as a **combinational circuit** (and picked the **multiplexer** design as the most efficient one), then made it run on its own as a **sequential circuit** using **JK flip-flops** clocked by an **IC 555 timer**. Each design was simulated in **Logisim** and the final version was built on real breadboards.
 
 <div align="center">
-
-| 0 | 3 | 2 | D | L | - | 2 | 1 | D | 3 | 1 | D | S | 1 |
-|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| 🟥 | 🟧 | 🟨 | 🟩 | 🟦 | 🟪 | 🟥 | 🟧 | 🟨 | 🟩 | 🟦 | 🟪 | 🟥 | 🟧 |
-
+<img src="assets/banner/sequence.svg" alt="The 14-character sequence 032DL-21D31DS1 in seven-segment form" width="100%"/>
 </div>
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## 🧩 How It Works
 
@@ -83,30 +101,36 @@ flowchart LR
 3. The 4-bit count `ABCD` drives **seven 8:1 multiplexers** (one for each segment `a`–`g`). `A B C` go to the select lines and `D` / `D'` / `0` / `1` go to the data inputs.
 4. The multiplexer outputs light up the right segments for each character.
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## 📊 Truth Table
 
+> 🟢 segment ON · ⚫ segment OFF · ❔ don't care
+
+<div align="center">
+<img src="assets/banner/segment-map.svg" alt="Segment labels a to g" width="170"/>
+</div>
+
 | # | Char | A | B | C | D | a | b | c | d | e | f | g |
 |:-:|:----:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-| 0 | **0** | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 0 |
-| 1 | **3** | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 |
-| 2 | **2** | 0 | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 |
-| 3 | **D** | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 |
-| 4 | **L** | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 0 |
-| 5 | **-** | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |
-| 6 | **2** | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | 1 |
-| 7 | **1** | 0 | 1 | 1 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
-| 8 | **D** | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 0 |
-| 9 | **3** | 1 | 0 | 0 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | 1 |
-| 10 | **1** | 1 | 0 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
-| 11 | **D** | 1 | 0 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 1 | 0 |
-| 12 | **S** | 1 | 1 | 0 | 0 | 1 | 0 | 1 | 1 | 0 | 1 | 1 |
-| 13 | **1** | 1 | 1 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
-| 14 | — | 1 | 1 | 1 | 0 | X | X | X | X | X | X | X |
-| 15 | — | 1 | 1 | 1 | 1 | X | X | X | X | X | X | X |
+| 0 | **0** | `0` | `0` | `0` | `0` | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | ⚫ |
+| 1 | **3** | `0` | `0` | `0` | `1` | 🟢 | 🟢 | 🟢 | 🟢 | ⚫ | ⚫ | 🟢 |
+| 2 | **2** | `0` | `0` | `1` | `0` | 🟢 | 🟢 | ⚫ | 🟢 | 🟢 | ⚫ | 🟢 |
+| 3 | **D** | `0` | `0` | `1` | `1` | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | ⚫ |
+| 4 | **L** | `0` | `1` | `0` | `0` | ⚫ | ⚫ | ⚫ | 🟢 | 🟢 | 🟢 | ⚫ |
+| 5 | **-** | `0` | `1` | `0` | `1` | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | ⚫ | 🟢 |
+| 6 | **2** | `0` | `1` | `1` | `0` | 🟢 | 🟢 | ⚫ | 🟢 | 🟢 | ⚫ | 🟢 |
+| 7 | **1** | `0` | `1` | `1` | `1` | ⚫ | 🟢 | 🟢 | ⚫ | ⚫ | ⚫ | ⚫ |
+| 8 | **D** | `1` | `0` | `0` | `0` | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | ⚫ |
+| 9 | **3** | `1` | `0` | `0` | `1` | 🟢 | 🟢 | 🟢 | 🟢 | ⚫ | ⚫ | 🟢 |
+| 10 | **1** | `1` | `0` | `1` | `0` | ⚫ | 🟢 | 🟢 | ⚫ | ⚫ | ⚫ | ⚫ |
+| 11 | **D** | `1` | `0` | `1` | `1` | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | 🟢 | ⚫ |
+| 12 | **S** | `1` | `1` | `0` | `0` | 🟢 | ⚫ | 🟢 | 🟢 | ⚫ | 🟢 | 🟢 |
+| 13 | **1** | `1` | `1` | `0` | `1` | ⚫ | 🟢 | 🟢 | ⚫ | ⚫ | ⚫ | ⚫ |
+| 14 | — | `1` | `1` | `1` | `0` | ❔ | ❔ | ❔ | ❔ | ❔ | ❔ | ❔ |
+| 15 | — | `1` | `1` | `1` | `1` | ❔ | ❔ | ❔ | ❔ | ❔ | ❔ | ❔ |
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## ⚡ Phase 1 — Combinational Circuit
 
@@ -172,7 +196,7 @@ g = A'C'D + A'CD' + ABD' + B'C'D
 </table>
 </div>
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## ⏱️ Phase 2 — Sequential Circuit
 
@@ -192,7 +216,7 @@ We built the counter three ways: with **D**, **JK** ⭐ and **T** flip-flops. Th
 </table>
 </div>
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## 🔌 555 Timer Pulse Generator
 
@@ -204,7 +228,7 @@ The **NE555** runs in **astable mode** as a free-running oscillator. An external
 
 **Parts:** IC-555 · 220 Ω & 10 kΩ resistors · 100 kΩ potentiometer · 10 µF & 10 nF (ceramic) capacitors · LED · 9 V battery + clip · breadboard · jumper wires
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## 🛒 Components & Budget
 
@@ -232,7 +256,7 @@ The **NE555** runs in **astable mode** as a free-running oscillator. An external
 <img src="assets/images/budget-2.png" width="600" alt="Receipt 2"/>
 </details>
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## 🚀 Run It in Logisim
 
@@ -250,7 +274,7 @@ The **NE555** runs in **astable mode** as a free-running oscillator. An external
    - Combinational: pick the **Poke tool** (👆) and toggle inputs `A B C D`.
    - Sequential: turn on **Simulate → Ticks Enabled** (`Ctrl + K`) and adjust **Tick Frequency** to watch the sequence play.
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## 📂 Repository Structure
 
@@ -264,19 +288,21 @@ Seven-Segment-Display-CSE231/
 │   ├── Components-Reference.pdf        # IC reference sheets (74151, 7476, CD4027, ...)
 │   └── Display-Sequences-Sec08.pdf     # Assigned display sequence per group
 ├── 📁 assets/
+│   ├── 📁 banner/                      # Custom animated SVG banner, sequence strip & dividers
 │   ├── 📁 images/                      # Circuit screenshots & demo GIF
 │   └── 📁 video/hardware-demo.mp4      # Breadboard demo video
+├── 📁 tools/generate_banners.py      # Python script that draws the SVG artwork
 ├── LICENSE
 └── README.md
 ```
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## 🎥 Demo Video
 
 ▶️ **[Watch the full hardware demo (MP4, 45 s)](assets/video/hardware-demo.mp4)**
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## 💡 Discussion & Lessons Learned
 
@@ -287,7 +313,7 @@ Seven-Segment-Display-CSE231/
   - 🧩 IC complications and differences between the **Logisim simulation and real hardware**, especially in the sequential part.
   - 💸 The budget went up because of gaps in early planning.
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## 👥 Team
 
@@ -307,13 +333,13 @@ Seven-Segment-Display-CSE231/
 
 </div>
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 ## 📜 License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
 
----
+<p align="center"><img src="assets/banner/divider.svg" width="100%" alt=""/></p>
 
 <div align="center">
 
@@ -322,3 +348,5 @@ This project is licensed under the [Apache License 2.0](LICENSE).
 Made with ❤️ and lots of jumper wires by [Md Mahdi Hasan](https://github.com/Md-MahdiHasan)
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff1744,25:ffd600,50:00e676,75:00e5ff,100:d500f9&height=120&section=footer" width="100%" alt=""/>
