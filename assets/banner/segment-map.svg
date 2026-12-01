@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="170" height="230" viewBox="0 0 170 230">
-<rect width="170" height="230" rx="16" fill="#0b0f1a"/>
+<rect width="170" height="230" rx="16" fill="#0d1117"/>
 <style>.l{font:800 20px Consolas,monospace;fill:#fff}</style>
-<polygon points="48.0,30 58.0,20.0 112.0,20.0 122.0,30 112.0,40.0 58.0,40.0" fill="#ff1744"/>
-<polygon points="125,33.0 135.0,43.0 135.0,92.0 125,102.0 115.0,92.0 115.0,43.0" fill="#ff9100"/>
-<polygon points="125,108.0 135.0,118.0 135.0,167.0 125,177.0 115.0,167.0 115.0,118.0" fill="#ffd600"/>
-<polygon points="48.0,180 58.0,170.0 112.0,170.0 122.0,180 112.0,190.0 58.0,190.0" fill="#00e676"/>
-<polygon points="45,108.0 55.0,118.0 55.0,167.0 45,177.0 35.0,167.0 35.0,118.0" fill="#00e5ff"/>
-<polygon points="45,33.0 55.0,43.0 55.0,92.0 45,102.0 35.0,92.0 35.0,43.0" fill="#2979ff"/>
-<polygon points="48.0,105.0 58.0,95.0 112.0,95.0 122.0,105.0 112.0,115.0 58.0,115.0" fill="#d500f9"/>
-<text x="85" y="37" text-anchor="middle" class="l" fill="#0b0f1a" style="fill:#0b0f1a">a</text>
-<text x="141" y="75" text-anchor="middle" class="l" fill="#ffffff" style="fill:#ffffff">b</text>
-<text x="141" y="150" text-anchor="middle" class="l" fill="#ffffff" style="fill:#ffffff">c</text>
-<text x="85" y="187" text-anchor="middle" class="l" fill="#0b0f1a" style="fill:#0b0f1a">d</text>
-<text x="29" y="150" text-anchor="middle" class="l" fill="#ffffff" style="fill:#ffffff">e</text>
-<text x="29" y="75" text-anchor="middle" class="l" fill="#ffffff" style="fill:#ffffff">f</text>
-<text x="85" y="112" text-anchor="middle" class="l" fill="#0b0f1a" style="fill:#0b0f1a">g</text>
+<polygon points="48.0,30 58.0,20.0 112.0,20.0 122.0,30 112.0,40.0 58.0,40.0" fill="#ff3b30"/>
+<polygon points="125,33.0 135.0,43.0 135.0,92.0 125,102.0 115.0,92.0 115.0,43.0" fill="#ff3b30"/>
+<polygon points="125,108.0 135.0,118.0 135.0,167.0 125,177.0 115.0,167.0 115.0,118.0" fill="#ff3b30"/>
+<polygon points="48.0,180 58.0,170.0 112.0,170.0 122.0,180 112.0,190.0 58.0,190.0" fill="#ff3b30"/>
+<polygon points="45,108.0 55.0,118.0 55.0,167.0 45,177.0 35.0,167.0 35.0,118.0" fill="#ff3b30"/>
+<polygon points="45,33.0 55.0,43.0 55.0,92.0 45,102.0 35.0,92.0 35.0,43.0" fill="#ff3b30"/>
+<polygon points="48.0,105.0 58.0,95.0 112.0,95.0 122.0,105.0 112.0,115.0 58.0,115.0" fill="#ff3b30"/>
+<text x="85" y="37" text-anchor="middle" class="l" fill="#0d1117" style="fill:#0d1117">a</text>
+<text x="141" y="75" text-anchor="middle" class="l" fill="#c9d1d9" style="fill:#c9d1d9">b</text>
+<text x="141" y="150" text-anchor="middle" class="l" fill="#c9d1d9" style="fill:#c9d1d9">c</text>
+<text x="85" y="187" text-anchor="middle" class="l" fill="#0d1117" style="fill:#0d1117">d</text>
+<text x="29" y="150" text-anchor="middle" class="l" fill="#c9d1d9" style="fill:#c9d1d9">e</text>
+<text x="29" y="75" text-anchor="middle" class="l" fill="#c9d1d9" style="fill:#c9d1d9">f</text>
+<text x="85" y="112" text-anchor="middle" class="l" fill="#0d1117" style="fill:#0d1117">g</text>
 <text x="85" y="216" text-anchor="middle" style="font:700 13px Consolas,monospace;fill:#90a4ae">a b c d e f g</text>
 </svg>

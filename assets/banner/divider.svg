@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="12" viewBox="0 0 1200 12">
-<defs><linearGradient id="r" x1="0" x2="1"><stop offset="0.000" stop-color="#ff1744"/><stop offset="0.077" stop-color="#ff6d00"/><stop offset="0.154" stop-color="#ffd600"/><stop offset="0.231" stop-color="#00e676"/><stop offset="0.308" stop-color="#00e5ff"/><stop offset="0.385" stop-color="#2979ff"/><stop offset="0.462" stop-color="#d500f9"/><stop offset="0.538" stop-color="#ff4081"/><stop offset="0.615" stop-color="#ff9100"/><stop offset="0.692" stop-color="#c6ff00"/><stop offset="0.769" stop-color="#1de9b6"/><stop offset="0.846" stop-color="#00b0ff"/><stop offset="0.923" stop-color="#651fff"/><stop offset="1.000" stop-color="#f50057"/></linearGradient></defs>
-<style>@keyframes m{from{transform:translateX(0)}to{transform:translateX(-1200px)}}.m{animation:m 6s linear infinite}</style>
-<rect width="1200" height="12" rx="6" fill="#0b0f1a"/>
-<g class="m"><rect y="3" width="1200" height="6" rx="3" fill="url(#r)"/><rect x="1200" y="3" width="1200" height="6" rx="3" fill="url(#r)"/></g>
-</svg>
