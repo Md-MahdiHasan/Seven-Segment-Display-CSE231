@@ -17,7 +17,6 @@
   <img src="https://img.shields.io/badge/Counter-MOD--14-FFD600?style=flat-square&labelColor=0b0f1a" alt="MOD-14"/>
   <img src="https://img.shields.io/badge/Course-CSE231L-FF1744?style=flat-square&labelColor=0b0f1a" alt="CSE231L"/>
   <img src="https://img.shields.io/badge/License-Apache%202.0-651FFF?style=flat-square&labelColor=0b0f1a" alt="License"/>
-  <img src="https://img.shields.io/github/repo-size/Md-MahdiHasan/Seven-Segment-Display-CSE231?style=flat-square&color=FF4081&labelColor=0b0f1a" alt="Repo size"/>
 </p>
 
 <table>

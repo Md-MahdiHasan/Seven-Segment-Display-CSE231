@@ -1,0 +1,2 @@
+tools/** linguist-vendored
+*.circ linguist-language=XML linguist-detectable
